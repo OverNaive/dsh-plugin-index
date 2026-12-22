@@ -1,0 +1,55 @@
+{
+  "format": 1,
+  "title": {
+    "en": "OverNaive DSH plugins",
+    "zh": "OverNaive DSH 插件"
+  },
+  "description": {
+    "en": "Plugins for DeepSeek Harness by OverNaive.",
+    "zh": "OverNaive 的 DeepSeek Harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "@overnaive/dsh-session-manager",
+      "title": {
+        "en": "Session manager",
+        "zh": "会话管理"
+      },
+      "description": {
+        "en": "Export, import, delete, and transfer single sessions in DeepSeek Harness, or delete every session in a workspace.",
+        "zh": "在 DeepSeek Harness 中导出、导入、删除和转移单个会话，也可删除整个工作区的全部会话。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzYiIGhlaWdodD0iMzYiIHZpZXdCb3g9IjAgMCAzNiAzNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNOS41IDguNUM5LjUgNi41NyAxMS4wNyA1IDEzIDVIMjNDMjQuOTMgNSAyNi41IDYuNTcgMjYuNSA4LjVWMTYuNUMyNi41IDE4LjQzIDI0LjkzIDIwIDIzIDIwSDE2TDExIDIzLjVWMjBIMTNDMTEuMDcgMjAgOS41IDE4LjQzIDkuNSAxNi41VjguNVoiIGZpbGw9InVybCgjc2Vzc2lvbi1tYW5hZ2VyLWJhY2spIiBmaWxsLW9wYWNpdHk9IjAuODUiIC8+CiAgPHBhdGggZD0iTTEzLjUgMTAuNzVIMjIuNU0xMy41IDE0LjI1SDE5LjUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz4KICA8cGF0aCBkPSJNMTIuNSAyNi41SDIzLjVDMjUuNDMgMjYuNSAyNyAyOC4wNyAyNyAzMFYzMUgxNS41IiBzdHJva2U9InVybCgjc2Vzc2lvbi1tYW5hZ2VyLWZyb250KSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz4KICA8cGF0aCBkPSJNMTUuNSAyOC4yNUwxMi43NSAzMUwxNS41IDMzLjc1IiBzdHJva2U9InVybCgjc2Vzc2lvbi1tYW5hZ2VyLWZyb250KSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgLz4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0ic2Vzc2lvbi1tYW5hZ2VyLWJhY2siIHgxPSIxOCIgeTE9IjUiIHgyPSIxOCIgeTI9IjIzIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM3QUMyRkYiIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRBNjVFOCIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InNlc3Npb24tbWFuYWdlci1mcm9udCIgeDE9IjE5IiB5MT0iMjYiIHgyPSIxOSIgeTI9IjM0IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIHN0b3AtY29sb3I9IiM0NUQ5RTciIC8+CiAgICAgIDxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzRBNjVFOCIgLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgo8L3N2Zz4K",
+      "author": "OverNaive",
+      "homepage": "https://github.com/OverNaive/dsh-session-manager#readme",
+      "repository": {
+        "url": "https://github.com/OverNaive/dsh-session-manager"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "deepseek-harness",
+          "session-manager",
+          "session",
+          "import",
+          "export",
+          "transfer"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1797957549,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/OverNaive/dsh-session-manager",
+            "commit": "4f17668ee7dd1fe0206bdebb52fa3dc46574b381"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
