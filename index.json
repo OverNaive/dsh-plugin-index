@@ -72,6 +72,18 @@
           "engines": {
             "dsh": "^0.3.0-rc.4"
           }
+        },
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1797959683,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/OverNaive/dsh-session-manager",
+            "commit": "56062a8a9732a55380f7ccca1440105c6c982608"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
         }
       ]
     }
