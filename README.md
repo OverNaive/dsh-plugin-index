@@ -17,6 +17,7 @@ git+https://github.com/OverNaive/dsh-plugin-index.git
 | 会话管理 / Session manager | `@overnaive/dsh-session-manager` | 一个组合包，含四个可单独开关的组件：导出、导入、删除（含整个工作区）、转移会话 |
 
 当前索引固定到插件仓库的完整 40 位 Git commit；安装时不会跟随移动的分支。
+会话管理 2.1.0 适配 DSH `>=0.4.0-alpha.1`；DSH 0.3.x 请使用 2.0.0。
 
 ## 维护
 
